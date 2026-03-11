@@ -1,0 +1,15 @@
+BLOCKMERGESORT(A, left, right)
+
+1. if size of subarray <= threshold
+       perform InsertionSort(A)
+       return
+
+2. mid = (left + right) / 2
+
+3. BLOCKMERGESORT(A, left, mid)
+
+4. BLOCKMERGESORT(A, mid + 1, right)
+
+5. BLOCKMERGE(A, left, mid, right)
+
+6. return
